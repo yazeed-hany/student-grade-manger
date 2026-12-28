@@ -1,8 +1,4 @@
-# student-grade-manger
-A Python desktop application for managing student grades, with a graphical interface, search, sorting, and performance statistics.
-# Student Grade Manager
 
-A desktop application built with Python and Tkinter to manage student grades and track academic performance through a graphical dashboard.
 
 ## Project Overview
 
